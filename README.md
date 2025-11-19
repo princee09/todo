@@ -12,7 +12,6 @@ A robust task management application built with the **MERN stack** (MongoDB, Exp
 
 * **🔐 Authentication:** Secure Login & Registration using JWT (JSON Web Tokens).
 * **📋 CRUD Operations:** Create, Read, Update, and Delete tasks.
-* **📅 Due Dates:** Set and edit due dates for tasks; highlights overdue items.
 * **💅 Modern UI:** Clean, responsive interface built with Tailwind CSS.
 * **🛡️ Protected Routes:** Backend middleware ensures user data privacy.
 
